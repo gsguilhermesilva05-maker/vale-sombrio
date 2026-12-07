@@ -1,0 +1,3 @@
+Imagem criada com image_gen integrado, usando a referencia visual fornecida.
+Prompt: folha pixel art original, cacador gotico adolescente, cabelo preto, olhos vermelhos, sobretudo vermelho-escuro, roupas pretas, botas e cintos de couro; espada de aco prateado sem magia; 12 colunas por 9 linhas, Idle/Walk/Run/Jump/Fall/Attack/Punch/Hurt/Death, fundo transparente.
+Recorte: 85 quadros utilizados, escala uniforme 0.75, alpha preservado e limpo para pixels opacos, base dos pes alinhada em y=95 de 128x96. Sprites Paper2D a 0.5 pixels/unidade. Originais anteriores preservados.

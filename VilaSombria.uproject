@@ -1,0 +1,70 @@
+﻿{
+    "FileVersion":  3,
+    "EngineAssociation":  "5.8",
+    "Category":  "Games",
+    "Description":  "ProtÃ³tipo inicial do projeto Vila Sombria em Unreal Engine 5.",
+    "Modules":  [
+                    {
+                        "Name":  "VilaSombria",
+                        "Type":  "Runtime",
+                        "LoadingPhase":  "Default",
+                        "AdditionalDependencies":  [
+                                                       "Engine"
+                                                   ]
+                    }
+                ],
+    "Plugins":  [
+                    {
+                        "Name":  "Paper2D",
+                        "Enabled":  true
+                    },
+                    {
+                        "Name":  "PythonScriptPlugin",
+                        "Enabled":  true
+                    },
+                    {
+                        "Name":  "EditorScriptingUtilities",
+                        "Enabled":  true
+                    },
+                    {
+                        "Name":  "UdpMessaging",
+                        "Enabled":  false
+                    },
+                    {
+                        "Name":  "TcpMessaging",
+                        "Enabled":  false
+                    },
+                    {
+                        "Name":  "AndroidFileServer",
+                        "Enabled":  false
+                    },
+                    {
+                        "Name":  "OnlineSubsystemNull",
+                        "Enabled":  false
+                    },
+                    {
+                        "Name":  "OnlineSubsystemGooglePlay",
+                        "Enabled":  false
+                    },
+                    {
+                        "Name":  "OnlineSubsystemIOS",
+                        "Enabled":  false
+                    },
+                    {
+                        "Name":  "OnlineSubsystemUtils",
+                        "Enabled":  false
+                    },
+                    {
+                        "Name":  "EOSShared",
+                        "Enabled":  false
+                    },
+                    {
+                        "Name":  "EditorTelemetry",
+                        "Enabled":  false
+                    },
+                    {
+                        "Name":  "RuntimeTelemetry",
+                        "Enabled":  false
+                    }
+                ]
+}

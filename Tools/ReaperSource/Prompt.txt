@@ -1,0 +1,3 @@
+Ferramenta: image_gen integrada. Referencia: Ceifador Sombrio anexado pelo usuario.
+Prompt: folha pixel art transparente de ceifador encapuzado, rosto negro e olhos vermelhos, capa cinza rasgada com forro vermelho, armadura e foice de aco; voltado a direita; seis frames em cada uma das cinco linhas Idle, Walk, Attack, Hurt, Death; escala consistente e pes alinhados. Sem texto ou cenario.
+Fonte gerada 1374x1145; recorte local em 30 frames 128x128 com escala uniforme e fundo transparente. Arte provisoria aproximada; nao e uma copia exata da referencia.

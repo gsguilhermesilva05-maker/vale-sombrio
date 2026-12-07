@@ -1,0 +1,5 @@
+Ferramenta: image_gen integrada; tres assets gerados com a imagem B do usuario como referencia obrigatoria. Fonte local: Far.png, Village.png e Bridge.png.
+Far: panorama pixel art noturno gotico, catedral em penhasco, lua vermelha, torres, pontes e cachoeiras, sem HUD/personagens.
+Village: panorama transparente com casas medievais detalhadas, janelas e lanternas ambar, portal de pedra com estandartes vermelhos, escadaria ao fundo, vegetacao escura; sem chao jogavel nem personagens.
+Bridge: fachada transparente de ponte de pedra com topo horizontal continuo, arcos, grades discretas e hera; sem cenario ou personagens.
+Sao tres camadas Paper2D, nao uma captura com HUD colada no jogo. Arte aproximada da referencia.

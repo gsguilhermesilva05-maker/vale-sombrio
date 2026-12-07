@@ -1,0 +1,46 @@
+# Unreal Engine and packaged output
+Binaries/
+Intermediate/
+DerivedDataCache/
+Saved/
+Logs/
+/Builds/
+/Build/*/FileOpenOrder/
+*.log
+*.exe
+*.pdb
+*.ilk
+*.obj
+*.pch
+*.pak
+*.ucas
+*.utoc
+*.ubulk.tmp
+
+# IDE and temporary files
+.vs/
+/*.sln
+*.suo
+*.user
+*.VC.db
+*.VC.opendb
+__pycache__/
+*.py[cod]
+*.tmp
+*.bak
+*~
+Thumbs.db
+.DS_Store
+
+# Credentials and local copies
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*.keystore
+*.jks
+/.backup/
+/Tools/compilar.ps1
+/Tools/package_shipping.ps1

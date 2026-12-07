@@ -1,0 +1,3 @@
+Ferramenta: image_gen integrada; recorte local com System.Drawing, sem novas dependencias.
+Prompt da adaptacao: usar obrigatoriamente a nova referencia; transformar o protagonista em adolescente negro, pele marrom-escura, cabelo preto volumoso com mechas sobre a testa, olhos vermelhos; sobretudo branco com gola alta e forro vermelho-escuro, roupas, luvas e botas pretas; espada simples prateada sem magia. Preservar as posicoes e poses da folha 1536x1024 com 12 colunas e 9 linhas, transparencias, dimensoes e tempos de animacao.
+85 sprites em 128x96, 0.5 pixel/unidade, base dos pes y=95. Estados Idle/Walk/Run/Jump/Fall/Attack/Punch/Hurt/Death. Fonte anterior preservada em Tools/HunterSource_Red_20261114.
